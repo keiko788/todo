@@ -1,0 +1,153 @@
+.todo__alert--success {
+    color: #0f5132;
+    font-weight: bold;
+    padding: 10px 30px;
+    border-color: #badbcc;
+    background-color: #d1e7dd;
+}
+
+.todo__alert--danger {
+    padding: 10px 0;
+    border-color: #f5c2c7;
+    background-color: #f8d7da;
+    color: #842029;
+}
+
+.todo__alert--danger ul {
+    margin: 0;
+}
+
+
+.todo__content {
+    max-width: 1230px;
+    padding: 30px 15px;
+    margin: 0 auto;
+}
+
+.todo__content-wrapper {
+    width: 70%;
+    margin: 0 auto;
+}
+
+
+.create-form,
+.search-form {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+}
+
+.create-form__item,
+.search-form__item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 70%;
+    column-gap: 10px;
+}
+
+.create-form__item-input,
+.search-form__item-input {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+    width: 70%;
+    height: 40px;
+}
+
+.create-form__item-select,
+.search-form__item-select {
+    width: 30%;
+    height: 40px;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+    padding-inline: 5px;
+
+}
+
+.form__button {
+    width: 20%;
+}
+
+.form__button-submit {
+    background-color: #000;
+    color: #fff;
+    border-radius: 3px;
+    padding: 10px;
+    width: 100%;
+    height: 40px;
+    border: none;
+    cursor: pointer;
+}
+
+.todo-table {
+    margin: 30px auto;
+    text-align: left;
+}
+
+.todo-table__inner {
+    width: 100%;
+}
+
+
+.todo-table__row {
+    width: 100%;
+    border-bottom: 1px solid #ddd;
+}
+
+.todo-table__header {
+    padding: 12px;
+    text-align: left;
+    font-weight: bold;
+}
+
+.todo-table__header-span:first-of-type {
+    display: inline-block;
+    margin-right: 40%;
+}
+
+.todo-table__item:first-of-type {
+    padding: 12px;
+    width: 90%;
+}
+
+.todo-table__item:last-of-type {
+    width: 10%;
+}
+
+
+.update-form {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.update-form__item {
+    width: 80%;
+    line-height: 50%;
+}
+
+.update-form__item-input {
+    width: 100%;
+    outline: none;
+    border: none;
+}
+
+.update-form__button-submit,
+.delete-form__button-submit {
+    color: #fff;
+    border-radius: 3px;
+    border: none;
+    padding: 5px;
+    width: 50px;
+    cursor: pointer;
+}
+
+.update-form__button-submit {
+    background-color: #0000ff;
+}
+
+.delete-form__button-submit {
+    background-color: #ff0000;
+}
