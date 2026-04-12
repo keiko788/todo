@@ -1,0 +1,135 @@
+.category__alert--success {
+    color: #0f5132;
+    font-weight: bold;
+    padding: 10px 30px;
+    border-color: #badbcc;
+    background-color: #d1e7dd;
+}
+
+.category__alert--danger {
+    padding: 10px 0;
+    border-color: #f5c2c7;
+    background-color: #f8d7da;
+    color: #842029;
+}
+
+.category__alert--danger ul {
+    margin: 0;
+}
+
+
+.category__content {
+    max-width: 1230px;
+    padding: 60px 15px;
+    margin: 0 auto;
+}
+
+.category__content-wrapper {
+    width: 70%;
+    margin: 0 auto;
+}
+
+
+.create-form {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+}
+
+.create-form__item {
+    width: 70%;
+}
+
+
+.create-form__item-input {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+    width: 100%;
+    height: 40px;
+}
+
+.create-form__button {
+    width: 20%;
+}
+
+.create-form__button-submit {
+    background-color: #000;
+    color: #fff;
+    border-radius: 3px;
+    padding: 10px;
+    width: 100%;
+    height: 40px;
+    border: none;
+    cursor: pointer;
+}
+
+.category-table {
+    margin: 30px auto;
+    text-align: left;
+}
+
+.category-table__inner {
+    width: 100%;
+}
+
+.category-table__row {
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #ddd;
+}
+
+.category-table__header {
+    padding: 12px;
+    text-align: left;
+    font-weight: bold;
+}
+
+
+.update-form {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.update-form__item {
+    width: 80%;
+    line-height: 50%;
+}
+
+.category-table__item:first-of-type {
+    padding: 12px;
+    width: 90%;
+}
+
+
+
+.update-form__item-input {
+    width: 100%;
+    outline: none;
+    border: none;
+}
+
+.update-form__button,
+.delete-form__button {
+    width: 50px;
+}
+
+.update-form__button-submit,
+.delete-form__button-submit {
+    color: #fff;
+    border-radius: 3px;
+    border: none;
+    padding: 5px;
+    width: 100%;
+    cursor: pointer;
+}
+
+.update-form__button-submit {
+    background-color: #0000ff;
+}
+
+.delete-form__button-submit {
+    background-color: #ff0000;
+}
