@@ -43,7 +43,7 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    width: 70%;
+    width: 73%;
     column-gap: 10px;
 }
 
@@ -54,6 +54,12 @@
     border-radius: 3px;
     width: 70%;
     height: 40px;
+}
+
+.create-form__item-deadline {
+    border: 1px solid #ddd;
+    height: 40px;
+    border-radius: 3px;
 }
 
 .create-form__item-select,
@@ -82,7 +88,7 @@
 }
 
 .todo-table {
-    margin: 30px auto;
+    margin: 45px auto;
     text-align: left;
 }
 
@@ -102,13 +108,16 @@
     font-weight: bold;
 }
 
-.todo-table__header-span:first-of-type {
+.todo-table__header-span {
     display: inline-block;
-    margin-right: 40%;
+    margin-right: 25%;
+}
+
+.todo-table__item {
+    padding: 12px 12px 18px;
 }
 
 .todo-table__item:first-of-type {
-    padding: 12px;
     width: 90%;
 }
 
@@ -123,15 +132,70 @@
     align-items: center;
 }
 
+
 .update-form__item {
     width: 80%;
     line-height: 50%;
+    margin-bottom: 6px;
 }
 
+.overdue {
+    color: #f92429;
+    font-size: 14px;
+}
+
+.soon {
+    color: orange;
+    font-size: 14px;
+}
+
+.deadline-overdue {
+    background-color: #f92429;
+    color: #fff;
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+.deadline-soon {
+    background-color: orange;
+    color: #fff;
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+.update-form__deadline {
+    font-size: 13.33px;
+}
+
+
+
 .update-form__item-input {
-    width: 100%;
     outline: none;
     border: none;
+    font-size: 17px;
+    line-height: 1.5;
+}
+
+.update-form__input-deadline {
+    border: 1px solid #aaa;
+    color: #aaa;
+}
+
+.update-form__item-p {
+    font-size: 13.3px;
+}
+
+.update-form__item-select {
+    border: 1px solid #aaa;
+    color: #aaa;
+    font-size: 13.3px;
+}
+
+.no-deadline,
+.no-category {
+    color: #aaa;
+    font-style: italic;
+    font-size: 13.3px;
 }
 
 .update-form__button-submit,

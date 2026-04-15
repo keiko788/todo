@@ -8,7 +8,7 @@ use Illuminate\Database\Eloquent\Model;
 class Todo extends Model
 {
     use HasFactory;
-    protected $fillable = ['category_id', 'content'];
+    protected $fillable = ['category_id', 'content', 'deadline'];
     
     public function category() {
         return $this->belongsTo(Category::class);
